@@ -1,0 +1,12 @@
+[server]
+enableStaticServing = true
+
+[theme]
+primaryColor = "#1f6feb"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#182233"
+textColor = "#fafafa"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

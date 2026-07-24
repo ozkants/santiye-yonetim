@@ -1,0 +1,26 @@
+{
+  "name": "Şantiye Yönetim ve İş Programı Hesaplama",
+  "short_name": "Şantiye Yönetim",
+  "description": "Talha SEL - İş Programı Cetveli baz alınarak geliştirilmiş, Excel formüllerini birebir hesaplayan şantiye yönetim ve iş programı takvim uygulaması.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1117",
+  "theme_color": "#1f6feb",
+  "lang": "tr-TR",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
